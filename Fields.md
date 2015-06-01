@@ -2,9 +2,9 @@
 Written by Marisa, June 1, 2015
 
 Fields currently in editor/iso result:
-1. file uuid (for metadata record)
-1. language code
-1. char set
+    1. file uuid (for metadata record)
+    1. language code
+    1. char set
 1. contact (NKN)
 1. date stamp
 1. metadata standard & version
