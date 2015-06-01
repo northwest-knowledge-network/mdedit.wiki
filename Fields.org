@@ -2,9 +2,9 @@
 Written by Marisa, June 1, 2015
 
 Fields currently in editor/iso result:
-    1. file uuid (for metadata record)
-    1. language code
-    1. char set
+1. file uuid (for metadata record)
+1. language code
+1. char set
 1. contact (NKN)
 1. date stamp
 1. metadata standard & version
@@ -14,9 +14,9 @@ Fields currently in editor/iso result:
 1. abstract
 1. theme keywords
 1. place keywords
-1. lang
+1. language code for data
 1. topic category (ISO list)
-1. metadata constraints
+1. metadata constraints (NKN's license, CCL)
 1. metadata contact (NKN)
 
 Planned fields to add:
