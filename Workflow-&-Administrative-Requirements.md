@@ -1,6 +1,7 @@
 **Required User Actions:**
 _in Metadata Editor:_
 1. Select alternative to ISO or Select that product that will be described is tool/model/code/viz pdt
+
 1. Save Draft (done)
 1. Submit XML to NKN Portal for Publication
 1. Receive Notification that record is Published
