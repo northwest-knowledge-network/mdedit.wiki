@@ -18,8 +18,6 @@ Fields currently in editor/iso result:
 1. topic category (ISO list)
 1. metadata constraints (NKN's license, CCL)
 1. metadata contact (NKN)
-
-Planned fields to add:
 1. maintenance of data (default is "as needed")
 1. update frequency of data
 1. resource constraints
