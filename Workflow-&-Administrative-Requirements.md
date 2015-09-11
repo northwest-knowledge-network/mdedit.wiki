@@ -1,7 +1,7 @@
 **Required User Actions:**
 _in Metadata Editor:_
-1. Select alternative to ISO or Select that product that will be described is tool/model/code/viz pdt
 
+1. Select alternative to ISO or Select that product that will be described is tool/model/code/viz pdt
 1. Save Draft (done)
 1. Submit XML to NKN Portal for Publication
 1. Receive Notification that record is Published
@@ -12,6 +12,7 @@ _in Metadata Editor:_
 
 **Required Admin Actions:**
 _in NKN Portal Admin interface:_
+
 1. Review status of submitted metadata records
 1. Ability to edit metadata record
 1. Change status of record from _Posted_ to _Approved_ or _Action Needed_
@@ -22,6 +23,7 @@ _in NKN Portal Admin interface:_
 1. Moderated workflow, where we have a 'moderator' for certain records, like for NKN-supported projects
 
 _in Portal or other modular piece of system_:
+
 1. Upload dataset(s) for storage with NKN
 1.      (will need prompts between mdedit and upload app)
 1. Need way to link uuid for dataset with uuid for metadata record
