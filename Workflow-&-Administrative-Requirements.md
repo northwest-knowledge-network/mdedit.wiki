@@ -20,10 +20,11 @@ _in NKN Portal Admin interface:_
 1. See and review DOI Requests (need ability to link DOI to metadata record or vice versa)
 
 **Another idea**
+
 1. Moderated workflow, where we have a 'moderator' for certain records, like for NKN-supported projects
 
+**Other Portal Functions**
 _in Portal or other modular piece of system_:
-
 1. Upload dataset(s) for storage with NKN
 1.      (will need prompts between mdedit and upload app)
 1. Need way to link uuid for dataset with uuid for metadata record
